@@ -1,1 +1,1 @@
-# Competitive Programming Library
+# cp-library
